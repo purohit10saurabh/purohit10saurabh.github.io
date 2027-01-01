@@ -4,19 +4,19 @@ title: "Random questions"
 date: 2026-10-23
 ---
 
-## Some random interesting questions.
+## Some interesting questions I thought of in free time.
 <!--more-->
+
+- ## How is an invalid credit card number detected on payment websites as soon as you enter it without searching it in a database?
+<details>
+<summary>Hint</summary>
+The last 4 digits of a credit card number is the hash code of its previous digits. When you enter a credit card number, the system calculates the hash to verify if it matches the last 4 digits. This is an elegant way to disallow made up or incorrect credit card numbers without searching a database.
+</details>
 
 - ## How does a QR code work?
 <details>
 <summary>Hint</summary>
 The idea is that black and white squares in the image represent a binary string (in for example base64 format) which is decoded into a text string. The corner shapes on the image are detected to rotate the image for decoding. Moreover the binary code can use error correction and hash verification to read correctly even if a part of the image is obscured or tampered.
-</details>
-
-- ## How is a wrong credit card number detected as soon as you enter it without querying the server?
-<details>
-<summary>Hint</summary>
-The last 4 digits of a credit card number is the hash code of its previous digits. When you enter a credit card number, the system calculates the hash to verify if it matches the last 4 digits.
 </details>
 
 - ## How to find distance of moon from earth in your head? In my calculation, it came out as a quarter of the actual distance, but still within an order of magnitude which is more accurate than I expected. Though this used the radius of earth from memory. 

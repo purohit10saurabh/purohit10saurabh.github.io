@@ -13,7 +13,7 @@ permalink: /
   <div class="hero-text">
     <h1>Saurabh Purohit</h1>
     <p class="hero-tagline">{{ site.tagline }}</p>
-    <p>Hi, I am a mathematician by training with 8 years of ML research experience at Microsoft Research, Adobe, Goldman Sachs, and startups. My works include developing the zero-shot lipsync model that shipped in <a href="{{ links.adobe_lipsync }}">Adobe's dubbing & lipsync system</a> (inventor on its patent), <a href="{{ links.kdd_paper }}">research paper in zero-shot extreme classification</a> published at KDD conference, and a <a href="{{ links.github_stack }}">few open-source projects</a>. Apart from <a href="{{ '/hds/' | relative_url }}">math</a> and <a href="{{ '/research/' | relative_url }}">research</a>, I enjoy <a href="{{ '/travel/' | relative_url }}">travel</a>, fitness, and books.</p>
+    <p>Hi, I am a mathematician by training with 8 years of experience in ML research and engineering across Microsoft Research, Adobe, Goldman Sachs, and startups. My works include developing the zero-shot lipsync model that shipped in <a href="{{ links.adobe_lipsync }}">Adobe's dubbing & lipsync system</a> (inventor on its U.S. patent), <a href="{{ links.kdd_paper }}">research paper in zero-shot extreme classification</a> published at KDD conference, and <a href="{{ links.github_stack }}">open-source projects</a>. Apart from <a href="{{ '/hds/' | relative_url }}">math</a> and <a href="{{ '/research/' | relative_url }}">research</a>, I enjoy <a href="{{ '/travel/' | relative_url }}">travel</a>, gym, books and board games. Feel free to <a href="#contact">contact me</a> if you are interested in any of these!</p>
     <div class="hero-links">  
       <a class="hero-link-primary" href="{{ '/blog/' | relative_url }}">Blog</a>
       <a href="{{ links.github }}">GitHub</a>
@@ -92,7 +92,7 @@ permalink: /
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="contact">
   <h2>Contact</h2>
 <div class="social-icons" aria-label="Contact links">
   <a class="social-icon social-icon-light" href="mailto:{{ links.email }}" aria-label="Email">
@@ -108,6 +108,10 @@ permalink: /
     <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
   </a>
 </div>
+</section>
+
+<section>
+<p><em>P.S. None of the text on this page is AI-generated. Only the design/UI is made with the help of AI.</em></p>
 </section>
 
 {% include github-stars.html %}

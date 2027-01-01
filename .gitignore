@@ -1,4 +1,3 @@
-# Jekyll
 .jekyll-metadata
 .DS_Store
 .vscode/
@@ -8,5 +7,5 @@ _site/
 .cursor/
 
 # Personal
-todo.md
+ideas.md
 wip/
